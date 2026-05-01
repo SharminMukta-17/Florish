@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Florish</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .login-container {
+            max-width: 400px;
+            margin: 50px auto;
+            padding: 30px;
+            background: #f9f9f9;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .login-container h2 {
+            text-align: center;
+            color: #99beff;
+            margin-bottom: 30px;
+        }
+        .login-form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+        .form-group label {
+            margin-bottom: 5px;
+            font-weight: 500;
+            color: #333;
+        }
+        .form-group input {
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        .form-group input:focus {
+            outline: none;
+            border-color: #99beff;
+            box-shadow: 0 0 5px rgba(153, 190, 255, 0.3);
+        }
+        .btn-login {
+            padding: 12px;
+            background: #99beff;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .btn-login:hover {
+            background: #6ba3d9;
+        }
+        .signup-link {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+        .signup-link a {
+            color: #99beff;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+      <div class="logo" style="margin: 0 auto; text-align: center;">Florish<span>🌸</span></div>
+      <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+      </ul>
+  </nav>
+</header>
+
+<div class="login-container">
+    <h2>Login to Florish</h2>
+    
+    <form class="login-form" onsubmit="handleLogin(event)">
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+        </div>
+        <div class="form-group">
+            <label for="role">Login As</label>
+            <select id="role" name="role" style="padding: 10px; border: 1px solid #ddd; border-radius: 4px;">
+                <option value="customer">Customer</option>
+                <option value="florist">Florist</option>
+                <option value="admin">Admin</option>
+            </select>
+        </div>
+        <button type="submit" class="btn-login">Login</button>
+    </form>
+    
+    <div class="signup-link">
+        Don't have an account? <a href="signup.html">Sign Up</a>
+    </div>
+</div>
+
+<footer>
+   <p>© 2025 Florish - Flower E-commerce Platform</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

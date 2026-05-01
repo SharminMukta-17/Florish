@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Florish</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .about-container {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 40px 20px;
+        }
+        .about-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .about-header h2 {
+            color: #99beff;
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+            align-items: center;
+        }
+        .about-content img {
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .about-text h3 {
+            color: #99beff;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+        .about-text p {
+            margin-bottom: 15px;
+            line-height: 1.8;
+            color: #555;
+        }
+        .mission-values {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 30px;
+        }
+        .value-box {
+            background: #f5f5f5;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #99beff;
+        }
+        .value-box h4 {
+            color: #99beff;
+            margin-top: 0;
+        }
+        @media (max-width: 768px) {
+            .about-content,
+            .mission-values {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+      <div class="logo" style="margin: 0 auto; text-align: center;">Florish<span>🌸</span></div>
+
+      <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="customer/shop.html">Shop</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html" class="login-btn">Login</a></li>
+      </ul>
+  </nav>
+</header>
+
+<div class="about-container">
+    <div class="about-header">
+        <h2>About Florish 🌸</h2>
+        <p>Bringing the beauty of nature to your special moments</p>
+    </div>
+
+    <div class="about-content">
+        <div>
+            <img src="images/Rose.jpg" alt="Fresh Flowers">
+        </div>
+        <div class="about-text">
+            <h3>Our Story</h3>
+            <p>Florish was founded with a simple mission: to make beautiful, fresh flowers accessible to everyone. We believe that flowers have the power to brighten any day and express emotions words cannot.</p>
+            
+            <h3>Why Choose Us?</h3>
+            <p>✓ Fresh flowers sourced daily from trusted growers<br>
+            ✓ Expert florists who create stunning arrangements<br>
+            ✓ Same-day delivery in selected areas<br>
+            ✓ Competitive pricing with seasonal discounts<br>
+            ✓ Customizable bouquets for all occasions</p>
+        </div>
+    </div>
+
+    <div class="mission-values">
+        <div class="value-box">
+            <h4>🎯 Our Mission</h4>
+            <p>To provide the freshest flowers and create memorable experiences for our customers through beautiful arrangements and excellent service.</p>
+        </div>
+        <div class="value-box">
+            <h4>💚 Our Values</h4>
+            <p>Quality, sustainability, customer satisfaction, and innovation drive everything we do. We're committed to ethical sourcing and eco-friendly packaging.</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+   <p>© 2025 Florish - Flower E-commerce Platform</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
